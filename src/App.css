@@ -2,7 +2,7 @@
 @font-face{
 
   font-family: Centra;
-  src: url('/home/young-jesus/Documents/my-portfolio-2024/src/component/assets/font/CentraNo2-Book.ttf');
+  src: url('./component/assets/font/CentraNo2-Book.ttf');
   font-weight: 700;
 }
 

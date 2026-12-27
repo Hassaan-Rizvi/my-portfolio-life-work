@@ -1,10 +1,10 @@
 import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
-import logo from '/home/young-jesus/Documents/my-portfolio-2024/src/component/assets/img/logo.svg'
-import navIcon1 from '/home/young-jesus/Documents/my-portfolio-2024/src/component/assets/img/nav-icon1.svg'
-import navIcon2 from '/home/young-jesus/Documents/my-portfolio-2024/src/component/assets/img/nav-icon2.svg'
-import navIcon3 from '/home/young-jesus/Documents/my-portfolio-2024/src/component/assets/img/nav-icon3.svg'
+import logo from './assets/img/logo.svg'
+import navIcon1 from './assets/img/nav-icon1.svg'
+import navIcon2 from './assets/img/nav-icon2.svg'
+import navIcon3 from './assets/img/nav-icon3.svg'
 
 
 import {useEffect, useState} from "react";
